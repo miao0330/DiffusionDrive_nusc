@@ -1,0 +1,3 @@
+# ninja log v7
+0	13987	1782282214407582000	/htfs/filesystem_pfs/waytous/lixm/DiffusionDrive/projects/mmdet3d_plugin/ops/build/temp.linux-x86_64-cpython-38/src/deformable_aggregation_cuda.o	c67f48baae5ee4e8
+0	20883	1782282214407253000	/htfs/filesystem_pfs/waytous/lixm/DiffusionDrive/projects/mmdet3d_plugin/ops/build/temp.linux-x86_64-cpython-38/src/deformable_aggregation.o	d5f4f6a1a0e7d055

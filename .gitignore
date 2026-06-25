@@ -1,0 +1,22 @@
+
+# training outputs
+work_dirs/
+outputs/
+logs/
+*.pkl
+*.pth
+*.pt
+*.ckpt
+*.log
+events.out.tfevents*
+
+# training outputs
+work_dirs/
+outputs/
+logs/
+*.pkl
+*.pth
+*.pt
+*.ckpt
+*.log
+events.out.tfevents*
